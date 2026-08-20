@@ -20,7 +20,7 @@
             "jdbc:mysql://localhost:3306/smart_bite";
 
         String user = "root";
-        String pass = "Root@123";
+        String pass = "YOUR_MYSQL_PASSWORD";
 
         Class.forName("com.mysql.cj.jdbc.Driver");
 
