@@ -1,0 +1,21 @@
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# Java compiled files
+*.class
+
+# Build files
+build/
+target/
+
+# Tomcat
+logs/
+temp/
+work/
+
+# OS files
+.DS_Store
+Thumbs.db
